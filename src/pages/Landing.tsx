@@ -4,7 +4,6 @@ import { Link, Navigate } from "react-router-dom";
 import { useAuth } from "@/contexts/AuthContext";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
-import heroDealImg from "@/assets/hero-deal.jpg";
 
 import { DMark } from "@/components/DMark";
 
@@ -109,15 +108,9 @@ export default function Landing() {
               </Link>
             </div>
 
-            {/* Destra — la fotografia, senza niente sopra */}
+            {/* Right: a plain brand panel (the template's stock photo had an unknown licence) */}
             <div className="relative">
-              <div className="rounded-2xl aspect-[4/3] overflow-hidden relative">
-                {/* Qui sopra c'era un velo scuro, che serviva a far leggere le
-                    schede sovrapposte alla foto: le notifiche di trattative
-                    inventate e la scheda «Pipeline value $284,500». Tolte
-                    quelle, il velo scuriva metà fotografia senza motivo. */}
-                <img src={heroDealImg} alt="Due professionisti davanti a un portatile durante un incontro" className="w-full h-full object-cover" />
-              </div>
+              <div className="rounded-2xl aspect-[4/3] overflow-hidden relative bg-gradient-to-br from-primary/80 to-primary/30" aria-hidden="true" />
             </div>
           </div>
         </div>
