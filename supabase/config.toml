@@ -1,0 +1,16 @@
+# Your Supabase project ref (the part before .supabase.co). `npm run brand` fills it in.
+project_id = "your-project-ref"
+
+# Il gateway di Supabase, con verify_jwt acceso, risponde 401 PRIMA che la
+# funzione parta. La scoperta MCP arriva per definizione senza token: senza
+# questa riga il client riceve un errore opaco e nei log non c'è niente,
+# perché la funzione non è mai stata eseguita.
+#
+# Non indebolisce nulla: la funzione verifica il token da sé contro l'emittente
+# Supabase, e ogni strumento esce su `!ctx.isAuthenticated()` prima di toccare
+# il database. La RLS resta l'unica autorità.
+[functions.mcp]
+verify_jwt = false
+
+[functions.lead-in]
+verify_jwt = false

@@ -1,0 +1,49 @@
+/* Marchio di esempio — copia questo file, non modificarlo.
+   Un viola-indaco: sostituiscilo coi colori veri del cliente.
+
+   Niente @layer qui dentro: questo file si carica DOPO index.css, quindi le
+   variabili vincono per ordine. Con @layer servirebbe @tailwind base, che sta
+   solo in index.css.
+
+   Qui dentro ci sono SOLO colori. Prima c'era anche un @import del carattere
+   Inter e una regola sul body: siccome questo file sta fuori dai layer e nel
+   cascade una regola fuori layer batte sempre una dentro @layer, quell'Inter
+   scavalcava l'Outfit dichiarato in index.css e il prodotto girava su due
+   caratteri — titoli in Outfit, tutto il testo sotto in Inter, in ogni
+   schermata. Il carattere lo decide index.css: non rimetterlo qui. */
+
+/* Il secondo selettore è la vetrina. La pagina di ingresso resta chiara anche
+   quando il resto del prodotto è in tema scuro, e per farlo index.css
+   ridichiara i token dentro .force-light — cioè DOPO il blocco :root del
+   marchio. Senza .force-light qui, la prima pagina che il cliente apre restava
+   del colore dello starter mentre tutto il resto era del suo. */
+:root,
+.force-light {
+  --primary: 250 84% 54%;
+  --primary-foreground: 0 0% 100%;
+  --ring: 250 84% 54%;
+
+  --secondary: 250 20% 96%;
+  --secondary-foreground: 250 15% 15%;
+  --accent: 250 20% 96%;
+  --accent-foreground: 250 15% 15%;
+  --muted: 250 18% 96%;
+  --muted-foreground: 250 10% 45%;
+  --border: 250 12% 90%;
+  --input: 250 12% 90%;
+}
+
+.dark {
+  --primary: 250 90% 68%;
+  --primary-foreground: 250 30% 10%;
+  --ring: 250 90% 68%;
+
+  --secondary: 250 15% 18%;
+  --secondary-foreground: 0 0% 98%;
+  --accent: 250 15% 18%;
+  --accent-foreground: 0 0% 98%;
+  --muted: 250 15% 18%;
+  --muted-foreground: 250 10% 65%;
+  --border: 250 12% 22%;
+  --input: 250 12% 22%;
+}

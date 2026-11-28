@@ -1,0 +1,24 @@
+-- Una trattativa appena nata non è quasi chiusa.
+--
+-- IL PROBLEMA, che si vede solo sommando: `deals.probability` aveva come
+-- valore di serie 100. Non è un numero neutro come uno zero o un null — è
+-- un'affermazione, e dice «questa si chiude di sicuro». Entra nella previsione
+-- ponderata a peso pieno.
+--
+-- I due moduli dell'interfaccia partono da 50 e lo scrivono sempre, quindi il
+-- valore di serie non li tocca mai. A cascarci sono i creatori che NON passano
+-- il campo: `mcp/tools/create-deal.ts`, cioè ogni trattativa che apre l'AI su
+-- richiesta del cliente. Quelle nascevano al 100% e gonfiavano la previsione
+-- senza che niente lo dicesse: il numero non sembrava sbagliato, sembrava solo
+-- alto. È il difetto peggiore, perché non si presenta come difetto.
+--
+-- Perché qui e non nei chiamanti: i chiamanti sono già due e diventeranno tre.
+-- Allineare il database al 50 che l'applicazione usa da sempre chiude il buco
+-- per tutti insieme, compreso chi scriverà domani.
+--
+-- Le trattative che esistono NON si toccano: 100 può essere una scelta
+-- deliberata di chi l'ha messa a mano, e riscriverla sarebbe cambiare i numeri
+-- di qualcuno per via di una nostra correzione. Cambia solo cosa succede da
+-- adesso in poi.
+
+alter table public.deals alter column probability set default 50;

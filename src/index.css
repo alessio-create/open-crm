@@ -1,0 +1,192 @@
+/* Qui c'era un @import di Outfit da Google Fonts, messo DOPO le direttive
+   Tailwind: in CSS l'@import deve precedere qualunque altra regola, quindi
+   veniva ignorato e il server di sviluppo usciva con errore. Era anche
+   inutile: index.html carica già Outfit, con il preconnect, cioè prima e
+   meglio di un import annidato in un foglio di stile. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 170 15% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 170 15% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 170 15% 12%;
+
+    --primary: 14 98% 60%;
+    --primary-foreground: 0 0% 100%;
+
+
+    --secondary: 170 22% 95%;
+    --secondary-foreground: 170 15% 12%;
+
+    --muted: 170 20% 95%;
+    --muted-foreground: 170 12% 46%;
+
+    --accent: 170 22% 95%;
+    --accent-foreground: 170 15% 12%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 170 10% 89%;
+    --input: 170 10% 89%;
+    --ring: 14 98% 60%;
+
+    --radius: 0.625rem;
+
+    /* I colori delle superfici della vetrina */
+    --surface-mint: 170 25% 94%;
+    --surface-mint-strong: 170 32% 82%;
+    --teal-data: 170 50% 45%;
+    --teal-dark: 170 15% 15%;
+
+    /* I colori degli stadi della pipeline */
+    --stage-prospect: 210 70% 55%;
+    --stage-qualified: 262 60% 55%;
+    --stage-proposal: 14 98% 60%;
+    --stage-negotiation: 40 85% 52%;
+    --stage-won: 170 50% 45%;
+    --stage-lost: 0 65% 50%;
+
+    /* Barra laterale — superficie menta con testo scuro */
+    --sidebar-background: 170 25% 94%;
+    --sidebar-foreground: 170 15% 12%;
+    --sidebar-primary: 14 98% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 170 20% 88%;
+    --sidebar-accent-foreground: 170 15% 12%;
+    --sidebar-border: 170 15% 88%;
+    --sidebar-ring: 14 98% 60%;
+  }
+
+  .dark {
+    --background: 170 12% 7%;
+    --foreground: 170 10% 93%;
+
+    --card: 170 10% 11%;
+    --card-foreground: 170 10% 93%;
+
+    --popover: 170 10% 11%;
+    --popover-foreground: 170 10% 93%;
+
+    --primary: 14 98% 65%;
+    --primary-foreground: 0 0% 100%;
+
+
+    --secondary: 170 8% 16%;
+    --secondary-foreground: 170 10% 93%;
+
+    --muted: 170 8% 16%;
+    --muted-foreground: 170 6% 50%;
+
+    --accent: 170 8% 16%;
+    --accent-foreground: 170 10% 93%;
+
+    /* Il rosso scuro di prima (0 62% 30%) era pensato come sfondo, ma qui
+       --destructive è quasi sempre TESTO: l'urgenza "Alta" delle cose da
+       fare, le scadenze scadute, gli errori dei moduli. Su fondo nero faceva
+       1,8:1 — cioè non si leggeva. Schiarito il rosso e scurito il testo che
+       ci va sopra, perché --destructive fa anche da sfondo pieno (bottoni,
+       distintivi, avvisi, la pallina delle notifiche): col bianco di prima
+       sopra un rosso chiaro avrei solo spostato il problema. */
+    --destructive: 0 91% 71%;
+    --destructive-foreground: 0 0% 10%;
+
+    --border: 170 8% 18%;
+    --input: 170 8% 18%;
+    --ring: 14 98% 65%;
+
+    --surface-mint: 170 10% 14%;
+    --surface-mint-strong: 170 12% 20%;
+    --teal-data: 170 50% 50%;
+    --teal-dark: 170 15% 80%;
+
+    --sidebar-background: 170 10% 11%;
+    --sidebar-foreground: 170 8% 82%;
+    --sidebar-primary: 14 98% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 170 10% 16%;
+    --sidebar-accent-foreground: 170 8% 82%;
+    --sidebar-border: 170 8% 16%;
+    --sidebar-ring: 14 98% 65%;
+  }
+}
+
+/* La vetrina resta chiara anche quando il prodotto è in tema scuro */
+.force-light {
+  --background: 150 20% 95%;
+  --foreground: 180 10% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 180 10% 10%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 180 10% 10%;
+  --primary: 14 98% 60%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 170 14% 90%;
+  --secondary-foreground: 170 15% 12%;
+  --muted: 170 12% 90%;
+  --muted-foreground: 170 8% 46%;
+  --accent: 170 14% 90%;
+  --accent-foreground: 170 15% 12%;
+  --border: 170 10% 86%;
+  --input: 170 10% 86%;
+  --ring: 14 98% 60%;
+  --surface-mint: 170 25% 94%;
+  --surface-mint-strong: 170 32% 82%;
+  --teal-data: 170 50% 45%;
+  --teal-dark: 170 15% 15%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Outfit', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* I grafici devono seguire il tema da soli.
+
+   Recharts disegna il riquadro che compare al passaggio del mouse con lo
+   sfondo bianco scritto dentro la libreria, mentre l'etichetta (il mese, il
+   nome dello stadio) eredita il colore del testo della pagina: in tema scuro
+   era testo chiaro su fondo bianco, cioè invisibile, su tutti e sei i
+   grafici del prodotto. Le etichette degli assi arrivavano col loro grigio
+   fisso #666, spento sul nero.
+
+   Sta qui fuori da .dark e da ogni @media apposta: legge i token, quindi vale
+   in chiaro, in scuro e coi colori del marchio del cliente senza doppioni.
+   Lo sfondo e il bordo del riquadro sono scritti dentro l'attributo style
+   della libreria, e contro quelli serve !important; il colore delle etichette
+   degli assi è un attributo di presentazione dell'SVG, che qualunque regola
+   CSS batte da sola. */
+.recharts-default-tooltip {
+  background-color: hsl(var(--popover)) !important;
+  border: 1px solid hsl(var(--border)) !important;
+  border-radius: var(--radius);
+  color: hsl(var(--popover-foreground)) !important;
+}
+
+.recharts-tooltip-label {
+  color: hsl(var(--popover-foreground));
+}
+
+.recharts-cartesian-axis-tick-value {
+  fill: hsl(var(--muted-foreground));
+}
