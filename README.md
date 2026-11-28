@@ -246,6 +246,15 @@ npm run check-mcp -- <your-project-ref> --app http://localhost:8080 \
 `SUPABASE_ACCESS_TOKEN` is a personal access token from
 supabase.com/dashboard/account/tokens.
 
+## Security
+
+Read this before you put your copy online.
+
+- **One install is one team.** The database rules let every signed-in user read and edit every company, contact, deal and activity. That is right for a single team, and it is why sign-ups must be closed.
+- **Close public sign-ups after your first account.** The first account created on a new database becomes the administrator, and colleagues join through invitations (Settings > Team). As soon as your own account exists, open the Supabase dashboard, go to Authentication > Sign In / Providers and turn off "Allow new users to sign up". Invitations keep working. If you skip this step, anyone who finds your URL can create an account and see your data.
+- **Keys stay on the server.** The frontend only uses the publishable key, which is meant to be public. The service role key is read by the Supabase functions from their environment and never reaches the browser. Keep `.env` out of git (it already is in `.gitignore`).
+- **AI access is per person and opt-in.** The MCP connection is off until a user turns it on for their own account, it goes through OAuth, and the agent acts with that user's permissions only.
+
 ## Make it yours
 
 Branding lives in three places, and no component hard-codes a product name:
