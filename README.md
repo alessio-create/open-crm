@@ -12,6 +12,76 @@ Every installation has its own database. Nothing is shared, nothing phones home.
 > English CRM terms to the words used in the interface, which is a good starting
 > point if you want to translate it.
 
+## Tour
+
+Everything below is recorded from the app running locally, filled with made-up demo data
+(fictional companies and people, `@example.com` addresses). Click a section's animation
+to open a full-size screenshot.
+
+### A quick look around
+
+A pass through every section, in the order of the sidebar.
+
+![A pass through every section of the app](docs/media/00-overview.gif)
+
+### Dashboard
+
+Deal count, pipeline value, win rate, recent activity and what closes or falls
+due this week, filtered by period; the bell holds your in-app notifications.
+
+[![Dashboard: switching period and opening notifications](docs/media/01-dashboard.gif)](docs/media/01-dashboard.png)
+
+### Pipeline
+
+Drag a deal to another stage to move it, then click it to open its panel with
+value, probability, expected close, tasks, quick activity logging and history.
+
+[![Pipeline: dragging a deal to a new stage and opening it](docs/media/02-pipeline.gif)](docs/media/02-pipeline.png)
+
+### Contacts
+
+Search the address book and open a contact to see their details, tags, open
+tasks and logged activities, with a button to email them.
+
+[![Contacts: searching and opening a contact](docs/media/03-contacts.gif)](docs/media/03-contacts.png)
+
+### Companies
+
+Each company keeps its sector, website and the list of contacts who work there.
+
+[![Companies: opening a company and its contacts](docs/media/04-companies.gif)](docs/media/04-companies.png)
+
+### Activities
+
+Every call, email, meeting and note the team logs, filterable by type, with a
+dialog to log a new one against a deal or a contact.
+
+[![Activities: filtering by type and logging a new one](docs/media/05-activities.gif)](docs/media/05-activities.png)
+
+### Tasks and calendar
+
+Tasks with priority and due date move to *Completati* when ticked; the calendar
+shows each day's activities, expected closings and tasks due
+([calendar screenshot](docs/media/07-calendar.png)).
+
+[![Tasks: completing one, then the calendar](docs/media/06-tasks.gif)](docs/media/06-tasks.png)
+
+### Forecast and reports
+
+Expected revenue month by month, weighted by each deal's probability, then
+charts of deals and value per stage and won versus lost
+([reports screenshot](docs/media/09-reports.png)).
+
+[![Forecast: monthly bars, then the reports page](docs/media/08-forecast.gif)](docs/media/08-forecast.png)
+
+### MCP connection for AI agents
+
+In Settings > *Integrazioni* each user turns on their own MCP connection, copies
+the server URL into Claude or another MCP client, and sees which tools the agent
+gets and whether each one reads or writes.
+
+[![Settings > Integrazioni: the MCP server URL and its tools](docs/media/10-mcp.gif)](docs/media/10-mcp.png)
+
 ## What it does
 
 - **Pipeline**: a Kanban board of deals you drag between stages, with filters,
