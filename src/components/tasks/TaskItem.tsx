@@ -13,7 +13,7 @@ interface TaskItemProps {
 
 const priorityColors: Record<string, string> = {
   high: "bg-destructive/10 text-destructive border-destructive/20",
-  medium: "bg-orange-500/10 text-orange-600 border-orange-500/20",
+  medium: "bg-orange-500/10 text-orange-800 dark:text-orange-300 border-orange-500/20",
   low: "bg-muted text-muted-foreground border-border",
 };
 
@@ -30,7 +30,7 @@ export function TaskItem({ task, onClick }: TaskItemProps) {
   const overdue = task.due_date && !task.completed && isPast(parseISO(task.due_date));
 
   return (
-    <div className={`flex items-start gap-3 rounded-lg border p-3 transition-colors cursor-pointer hover:bg-muted/50 ${task.completed ? "opacity-60" : ""}`} onClick={onClick}>
+    <div className={`flex items-start gap-3 rounded-lg border bg-card p-3 transition-colors cursor-pointer hover:bg-muted/50 ${task.completed ? "opacity-60" : ""}`} onClick={onClick}>
       <div onClick={(e) => e.stopPropagation()}>
         <Checkbox
           checked={task.completed}

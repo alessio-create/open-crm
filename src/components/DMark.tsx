@@ -1,7 +1,8 @@
 import { PRODOTTO } from "@/prodotto";
+import { cn } from "@/lib/utils";
 
 /**
- * Il marchio: un quadrato con dentro la sigla del prodotto.
+ * Il marchio: un quadrato cobalto di 30px con dentro la sigla del prodotto.
  *
  * Qui prima c'erano due tracciati che disegnavano a mano una «D» — la lettera
  * di un altro prodotto, rimasta dal template. `PRODOTTO.sigla` esisteva già,
@@ -10,24 +11,19 @@ import { PRODOTTO } from "@/prodotto";
  * barra laterale, nella pagina di accesso e nella vetrina. Ora la sigla arriva
  * da lì, e resta l'unico posto da cambiare.
  *
- * Nome, props e dimensione non cambiano: il componente è usato altrove.
+ * Il colore è --primary e non uno scritto a mano: il marchio segue il tema e
+ * il colore del cliente. `className` serve solo per i margini.
  */
-export function DMark({ className = "h-7 w-7" }: { className?: string }) {
+export function DMark({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 100 100" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
-      {/* currentColor e non un colore scritto a mano: il marchio segue il tema. */}
-      <rect x="10" y="10" width="80" height="80" rx="18" stroke="currentColor" strokeWidth="5" />
-      <text
-        x="50"
-        y="50"
-        textAnchor="middle"
-        dominantBaseline="central"
-        fill="currentColor"
-        fontSize="46"
-        fontWeight="700"
-      >
-        {PRODOTTO.sigla}
-      </text>
-    </svg>
+    <span
+      aria-hidden="true"
+      className={cn(
+        "inline-flex h-[30px] w-[30px] shrink-0 items-center justify-center rounded-[8px] bg-primary font-display text-base font-bold leading-none text-primary-foreground",
+        className,
+      )}
+    >
+      {PRODOTTO.sigla}
+    </span>
   );
 }

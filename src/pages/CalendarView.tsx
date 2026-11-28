@@ -95,7 +95,7 @@ export default function CalendarView() {
           >
             <ChevronLeft className="h-5 w-5" />
           </Button>
-          <span className="text-lg font-semibold min-w-[160px] text-center text-sidebar-foreground">{format(currentMonth, "MMMM yyyy", { locale: it })}</span>
+          <span className="text-lg font-semibold min-w-[160px] text-center text-foreground">{format(currentMonth, "MMMM yyyy", { locale: it })}</span>
           <Button
             variant="ghost"
             size="icon"
@@ -109,7 +109,7 @@ export default function CalendarView() {
 
       <div className="grid grid-cols-1 lg:grid-cols-4 gap-4">
         {/* Griglia del mese */}
-        <div className="lg:col-span-3 rounded-lg border">
+        <div className="lg:col-span-3 rounded-lg border bg-card">
           <div className="grid grid-cols-7 border-b">
             {weekdays.map((d) => (
               <div key={d} className="p-2 text-center text-xs font-medium text-muted-foreground">{d}</div>
@@ -152,13 +152,13 @@ export default function CalendarView() {
                       ))}
                       {items.deals.map((d) => (
                         <div key={d.id} className="text-xs mb-1.5">
-                          <Badge className="text-[10px] mr-1 bg-green-500/10 text-green-600 border-green-500/20" variant="outline">chiusura</Badge>
+                          <Badge className="text-[10px] mr-1 bg-green-500/10 text-green-800 dark:text-green-300 border-green-500/20" variant="outline">chiusura</Badge>
                           {d.title}
                         </div>
                       ))}
                       {items.tasks.map((t) => (
                         <div key={t.id} className="text-xs mb-1.5">
-                          <Badge className="text-[10px] mr-1 bg-amber-500/10 text-amber-600 border-amber-500/20" variant="outline">da fare</Badge>
+                          <Badge className="text-[10px] mr-1 bg-amber-500/10 text-amber-800 dark:text-amber-300 border-amber-500/20" variant="outline">da fare</Badge>
                           {t.title}
                         </div>
                       ))}
@@ -171,12 +171,12 @@ export default function CalendarView() {
         </div>
 
         {/* Colonna laterale: cosa c'e' nel giorno scelto */}
-        <div className="lg:col-span-1 rounded-lg border p-4 space-y-4">
+        <div className="lg:col-span-1 rounded-lg border bg-card p-4 space-y-4">
           <div>
             <p className="text-sm text-muted-foreground">In programma il</p>
             {/* C'era uno stile inline che imponeva un carattere del template
                 originale, mai caricato da nessuna parte: la data finiva nel
-                font di sistema invece che nell'Outfit del prodotto. Tolto
+                font di sistema invece che in quello del prodotto. Tolto
                 l'override, la riga eredita il carattere giusto. */}
             <p className="text-lg font-semibold">
               {format(autoSelectedDate, "PPP", { locale: it })}

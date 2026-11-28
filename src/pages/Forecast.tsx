@@ -107,7 +107,7 @@ export default function Forecast() {
               <s.icon className="h-4 w-4" style={{ color: s.color }} />
             </CardHeader>
             <CardContent>
-              {isLoading ? <Skeleton className="h-8 w-24" /> : <div className="text-2xl font-bold">{s.value}</div>}
+              {isLoading ? <Skeleton className="h-8 w-24" /> : <div className="font-mono text-2xl font-medium">{s.value}</div>}
             </CardContent>
           </Card>
         ))}

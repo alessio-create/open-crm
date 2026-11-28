@@ -170,7 +170,7 @@ export function DealDetailSheet({ deal, open, onOpenChange, stages }: DealDetail
           ) : (
             <>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
-                <div><span className="text-muted-foreground">Valore</span><p className="font-semibold text-lg">{formatCurrency(Number(deal.value))}</p></div>
+                <div><span className="text-muted-foreground">Valore</span><p className="font-mono font-medium text-lg">{formatCurrency(Number(deal.value))}</p></div>
                 <div><span className="text-muted-foreground">Probabilità</span><p className="font-semibold">{deal.probability}%</p></div>
                 {/* Il colore dello stadio lo sceglie il cliente dalle Impostazioni. Qui il
                     testo era "white" scritto a mano: sullo stadio giallo di partenza

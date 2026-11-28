@@ -70,7 +70,7 @@ export default function Pipeline() {
     return (
       <div className="flex flex-col items-center justify-center py-24">
         <Kanban className="h-16 w-16 text-muted-foreground/40 mb-4" />
-        <h2 className="text-2xl font-bold mb-2">Ancora nessuna pipeline</h2>
+        <h2 className="font-display text-2xl font-bold mb-2">Ancora nessuna pipeline</h2>
         <p className="text-muted-foreground mb-6">Create la prima pipeline per iniziare a seguire le trattative.</p>
         <Button onClick={handleCreatePipeline} size="lg">
           <Plus className="h-5 w-5 mr-2" /> Crea la pipeline

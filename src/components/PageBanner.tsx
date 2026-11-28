@@ -12,7 +12,7 @@ export function PageBanner({ title, description, avatar, children }: PageBannerP
         <div className="flex items-center gap-4 min-w-0">
           {avatar}
           <div className="min-w-0">
-            <h1 className="text-xl md:text-2xl font-semibold tracking-tight truncate">
+            <h1 className="font-display text-xl md:text-2xl font-bold tracking-tight truncate">
               {title}
             </h1>
             {description && (

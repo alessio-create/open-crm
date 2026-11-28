@@ -64,10 +64,10 @@ export default function Landing() {
     <div className="force-light min-h-screen bg-background text-foreground antialiased">
 
       {/* Barra in alto — compare scorrendo */}
-      <nav className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4 md:px-12 lg:px-20 bg-white/95 backdrop-blur-sm shadow-sm transition-all duration-300 ${showNav ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>
+      <nav className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4 md:px-12 lg:px-20 bg-background/95 backdrop-blur-sm shadow-sm transition-all duration-300 ${showNav ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'}`}>
         <div className="flex items-center gap-1.5">
-          <DMark className="h-7 w-7 text-foreground" />
-          <span className="font-bold text-lg tracking-tight text-foreground">
+          <DMark />
+          <span className="font-display font-bold text-lg tracking-tight text-foreground">
             {PRODOTTO.nome}
           </span>
         </div>
@@ -84,17 +84,17 @@ export default function Landing() {
       </nav>
 
       {/* ─── Apertura ─── */}
-      <section className="relative overflow-hidden bg-white">
+      <section className="relative overflow-hidden bg-background">
         <FadedGrid className="text-foreground/[0.04]" />
         <div className="relative z-10 px-6 md:px-12 lg:px-20 pt-10 pb-20 md:pt-16 md:pb-32">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* Sinistra — il testo */}
             <div>
               <div className="flex items-center gap-2 mb-6">
-                <DMark className="h-9 w-9 text-foreground" />
-                <span className="font-bold text-xl tracking-tight text-foreground">{PRODOTTO.nome}</span>
+                <DMark />
+                <span className="font-display font-bold text-xl tracking-tight text-foreground">{PRODOTTO.nome}</span>
               </div>
-              <h1 className="font-sans text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.08] mb-6 text-balance">
+              <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-[1.08] mb-6 text-balance">
                 Tutto lo studio,<br />in un posto solo
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg mb-10 leading-relaxed">
@@ -117,44 +117,44 @@ export default function Landing() {
       </section>
 
       {/* ─── Cosa fa ─── */}
-      <section className="relative z-[2] overflow-hidden rounded-t-[2rem] -mt-8 bg-surface-mint">
+      <section className="relative z-[2] overflow-hidden rounded-t-[2rem] -mt-8 bg-surface">
         <div className="relative z-10 px-6 md:px-12 lg:px-20 pt-20 pb-28 md:pt-28 md:pb-36">
           <div className="max-w-7xl mx-auto">
             <Pill>Pensato per lo studio</Pill>
-            <h2 className="font-sans text-3xl md:text-4xl font-bold tracking-tight mb-16 max-w-lg mt-5 text-balance">
+            <h2 className="font-display text-3xl md:text-4xl font-bold tracking-tight mb-16 max-w-lg mt-5 text-balance">
               Tutto quello che serve. Niente di più.
             </h2>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
               {/* Riquadro 1 — si parte dai vostri dati */}
               <div className="group">
-                <div className="rounded-tl-[2rem] rounded-tr-lg rounded-bl-lg rounded-br-[2rem] p-8 mb-5 aspect-[4/3] flex items-center justify-center overflow-hidden bg-surface-mint-strong">
+                <div className="rounded-tl-[2rem] rounded-tr-lg rounded-bl-lg rounded-br-[2rem] p-8 mb-5 aspect-[4/3] flex items-center justify-center overflow-hidden bg-surface-strong">
                   <svg viewBox="0 0 280 200" className="w-full" fill="none" xmlns="http://www.w3.org/2000/svg">
                     {/* I tre passaggi */}
                     <rect x="20" y="25" width="75" height="75" rx="12" fill="white" />
-                    <rect x="44" y="42" width="28" height="28" rx="7" fill="hsl(170,30%,88%)" />
-                    <rect x="49" y="50" width="18" height="4" rx="2" fill="hsl(170,15%,15%)" opacity="0.5" />
-                    <rect x="49" y="58" width="10" height="4" rx="2" fill="hsl(170,15%,15%)" opacity="0.25" />
-                    <text x="57" y="92" fill="hsl(170,15%,15%)" fontSize="10" fontWeight="600" fontFamily="sans-serif" textAnchor="middle">Importa</text>
+                    <rect x="44" y="42" width="28" height="28" rx="7" fill="hsl(42,38%,89%)" />
+                    <rect x="49" y="50" width="18" height="4" rx="2" fill="hsl(230,15%,6%)" opacity="0.5" />
+                    <rect x="49" y="58" width="10" height="4" rx="2" fill="hsl(230,15%,6%)" opacity="0.25" />
+                    <text x="57" y="92" fill="hsl(230,15%,6%)" fontSize="10" fontWeight="600" fontFamily="sans-serif" textAnchor="middle">Importa</text>
 
                     <rect x="103" y="25" width="75" height="75" rx="12" fill="white" />
-                    <rect x="118" y="48" width="45" height="6" rx="3" fill="hsl(170,30%,88%)" />
-                    <rect x="118" y="48" width="30" height="6" rx="3" fill="hsl(170,15%,15%)" opacity="0.25" />
-                    <rect x="118" y="60" width="45" height="6" rx="3" fill="hsl(170,30%,88%)" />
-                    <rect x="118" y="60" width="38" height="6" rx="3" fill="hsl(170,15%,15%)" opacity="0.15" />
-                    <text x="140" y="92" fill="hsl(170,15%,15%)" fontSize="10" fontWeight="600" fontFamily="sans-serif" textAnchor="middle">Configura</text>
+                    <rect x="118" y="48" width="45" height="6" rx="3" fill="hsl(42,38%,89%)" />
+                    <rect x="118" y="48" width="30" height="6" rx="3" fill="hsl(230,15%,6%)" opacity="0.25" />
+                    <rect x="118" y="60" width="45" height="6" rx="3" fill="hsl(42,38%,89%)" />
+                    <rect x="118" y="60" width="38" height="6" rx="3" fill="hsl(230,15%,6%)" opacity="0.15" />
+                    <text x="140" y="92" fill="hsl(230,15%,6%)" fontSize="10" fontWeight="600" fontFamily="sans-serif" textAnchor="middle">Configura</text>
 
                     <rect x="186" y="25" width="75" height="75" rx="12" fill="white" />
-                    <circle cx="223" cy="55" r="14" fill="hsl(170,30%,88%)" />
-                    <path d="M216 55 L221 60 L231 50" stroke="hsl(170,15%,15%)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-                    <text x="223" y="92" fill="hsl(170,15%,15%)" fontSize="10" fontWeight="600" fontFamily="sans-serif" textAnchor="middle">Pronto</text>
+                    <circle cx="223" cy="55" r="14" fill="hsl(42,38%,89%)" />
+                    <path d="M216 55 L221 60 L231 50" stroke="hsl(230,15%,6%)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                    <text x="223" y="92" fill="hsl(230,15%,6%)" fontSize="10" fontWeight="600" fontFamily="sans-serif" textAnchor="middle">Pronto</text>
 
                     {/* La barra della pipeline, in basso */}
                     <rect x="40" y="120" width="200" height="50" rx="12" fill="white" />
-                    <rect x="56" y="136" width="50" height="8" rx="4" fill="hsl(170,15%,15%)" opacity="0.7" />
-                    <rect x="112" y="136" width="35" height="8" rx="4" fill="hsl(170,15%,15%)" opacity="0.35" />
-                    <rect x="153" y="136" width="25" height="8" rx="4" fill="hsl(170,15%,15%)" opacity="0.15" />
-                    <rect x="56" y="152" width="120" height="4" rx="2" fill="hsl(170,30%,88%)" />
+                    <rect x="56" y="136" width="50" height="8" rx="4" fill="hsl(230,15%,6%)" opacity="0.7" />
+                    <rect x="112" y="136" width="35" height="8" rx="4" fill="hsl(230,15%,6%)" opacity="0.35" />
+                    <rect x="153" y="136" width="25" height="8" rx="4" fill="hsl(230,15%,6%)" opacity="0.15" />
+                    <rect x="56" y="152" width="120" height="4" rx="2" fill="hsl(42,38%,89%)" />
                   </svg>
                 </div>
                 <h3 className="font-sans font-semibold text-lg mb-2">Si parte dai vostri dati</h3>
@@ -163,7 +163,7 @@ export default function Landing() {
 
               {/* Riquadro 2 — il lavoro di tutti, in chiaro */}
               <div className="group">
-                <div className="rounded-tl-[2rem] rounded-tr-lg rounded-bl-lg rounded-br-[2rem] p-8 mb-5 aspect-[4/3] flex items-center justify-center overflow-hidden bg-surface-mint-strong">
+                <div className="rounded-tl-[2rem] rounded-tr-lg rounded-bl-lg rounded-br-[2rem] p-8 mb-5 aspect-[4/3] flex items-center justify-center overflow-hidden bg-surface-strong">
                   <svg viewBox="0 0 280 200" className="w-full" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <defs>
                       <clipPath id="av1"><circle cx="70" cy="38" r="24" /></clipPath>
@@ -173,18 +173,18 @@ export default function Landing() {
                     {/* Le persone */}
                     <circle cx="70" cy="38" r="27" fill="white" />
                     <circle cx="140" cy="38" r="27" fill="white" />
-                    <circle cx="210" cy="38" r="27" fill="white" />                    <text x="70" y="45" textAnchor="middle" fontSize="18" fontWeight="600" fill="hsl(170,15%,35%)">MR</text>
-                    <text x="140" y="45" textAnchor="middle" fontSize="18" fontWeight="600" fill="hsl(170,15%,35%)">GV</text>
-                    <text x="210" y="45" textAnchor="middle" fontSize="18" fontWeight="600" fill="hsl(170,15%,35%)">LB</text>
+                    <circle cx="210" cy="38" r="27" fill="white" />                    <text x="70" y="45" textAnchor="middle" fontSize="18" fontWeight="600" fill="hsl(44,9%,38%)">MR</text>
+                    <text x="140" y="45" textAnchor="middle" fontSize="18" fontWeight="600" fill="hsl(44,9%,38%)">GV</text>
+                    <text x="210" y="45" textAnchor="middle" fontSize="18" fontWeight="600" fill="hsl(44,9%,38%)">LB</text>
 
                     {/* Le schede delle trattative */}
                     <rect x="55" y="82" width="75" height="36" rx="8" fill="white" />
-                    <rect x="67" y="92" width="40" height="5" rx="2.5" fill="hsl(170,15%,15%)" opacity="0.6" />
-                    <rect x="67" y="102" width="24" height="5" rx="2.5" fill="hsl(170,15%,15%)" opacity="0.2" />
+                    <rect x="67" y="92" width="40" height="5" rx="2.5" fill="hsl(230,15%,6%)" opacity="0.6" />
+                    <rect x="67" y="102" width="24" height="5" rx="2.5" fill="hsl(230,15%,6%)" opacity="0.2" />
 
                     <rect x="138" y="82" width="75" height="36" rx="8" fill="white" />
-                    <rect x="150" y="92" width="44" height="5" rx="2.5" fill="hsl(170,15%,15%)" opacity="0.6" />
-                    <rect x="150" y="102" width="30" height="5" rx="2.5" fill="hsl(170,15%,15%)" opacity="0.2" />
+                    <rect x="150" y="92" width="44" height="5" rx="2.5" fill="hsl(230,15%,6%)" opacity="0.6" />
+                    <rect x="150" y="102" width="30" height="5" rx="2.5" fill="hsl(230,15%,6%)" opacity="0.2" />
 
                     {/* Seconda riga, stesse posizioni */}
                     <rect x="55" y="126" width="75" height="32" rx="8" fill="white" opacity="0.6" />
@@ -200,7 +200,7 @@ export default function Landing() {
 
               {/* Riquadro 3 — la previsione */}
               <div className="group">
-                <div className="rounded-tl-[2rem] rounded-tr-lg rounded-bl-lg rounded-br-[2rem] p-8 mb-5 aspect-[4/3] flex items-center justify-center overflow-hidden bg-surface-mint-strong">
+                <div className="rounded-tl-[2rem] rounded-tr-lg rounded-bl-lg rounded-br-[2rem] p-8 mb-5 aspect-[4/3] flex items-center justify-center overflow-hidden bg-surface-strong">
                   <svg viewBox="0 0 280 190" className="w-full" fill="none" xmlns="http://www.w3.org/2000/svg">
                     {/* L'asse verticale portava le etichette $80k / $60k / $40k /
                         $20k: cifre inventate, e in dollari. Sono state tolte
@@ -208,10 +208,10 @@ export default function Landing() {
                         "un andamento nel tempo", non un importo. Senza etichette
                         la griglia parte da x=20, così il riquadro non resta con
                         un margine vuoto a sinistra. */}
-                    <line x1="20" y1="30" x2="262" y2="30" stroke="hsl(170 30% 76%)" strokeWidth="0.5" />
-                    <line x1="20" y1="65" x2="262" y2="65" stroke="hsl(170 30% 76%)" strokeWidth="0.5" />
-                    <line x1="20" y1="100" x2="262" y2="100" stroke="hsl(170 30% 76%)" strokeWidth="0.5" />
-                    <line x1="20" y1="135" x2="262" y2="135" stroke="hsl(170 30% 76%)" strokeWidth="0.5" />
+                    <line x1="20" y1="30" x2="262" y2="30" stroke="hsl(43 20% 68%)" strokeWidth="0.5" />
+                    <line x1="20" y1="65" x2="262" y2="65" stroke="hsl(43 20% 68%)" strokeWidth="0.5" />
+                    <line x1="20" y1="100" x2="262" y2="100" stroke="hsl(43 20% 68%)" strokeWidth="0.5" />
+                    <line x1="20" y1="135" x2="262" y2="135" stroke="hsl(43 20% 68%)" strokeWidth="0.5" />
 
                     {/* Le colonne, appoggiate alla base y=155 */}
                     <rect x="65" y="108" width="22" height="47" rx="4" fill="white" opacity="0.6" />
@@ -222,16 +222,16 @@ export default function Landing() {
                     <rect x="240" y="34" width="22" height="121" rx="4" fill="white" />
 
                     {/* La linea di tendenza, staccata dalle colonne */}
-                    <path d="M76 100 C106 82, 121 74, 146 66 S181 50, 216 38 S241 24, 251 20" stroke="hsl(170,15%,15%)" strokeWidth="2" strokeLinecap="round" strokeDasharray="5 4" opacity="0.45" />
-                    <circle cx="251" cy="20" r="4" fill="hsl(170,15%,15%)" opacity="0.55" />
+                    <path d="M76 100 C106 82, 121 74, 146 66 S181 50, 216 38 S241 24, 251 20" stroke="hsl(230,15%,6%)" strokeWidth="2" strokeLinecap="round" strokeDasharray="5 4" opacity="0.45" />
+                    <circle cx="251" cy="20" r="4" fill="hsl(230,15%,6%)" opacity="0.55" />
 
                     {/* Etichette dell'asse orizzontale */}
-                    <text x="76" y="168" fill="hsl(170,15%,15%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Gen</text>
-                    <text x="111" y="168" fill="hsl(170,15%,15%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Feb</text>
-                    <text x="146" y="168" fill="hsl(170,15%,15%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Mar</text>
-                    <text x="181" y="168" fill="hsl(170,15%,15%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Apr</text>
-                    <text x="216" y="168" fill="hsl(170,15%,15%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Mag</text>
-                    <text x="251" y="168" fill="hsl(170,15%,15%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Giu</text>
+                    <text x="76" y="168" fill="hsl(230,15%,6%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Gen</text>
+                    <text x="111" y="168" fill="hsl(230,15%,6%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Feb</text>
+                    <text x="146" y="168" fill="hsl(230,15%,6%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Mar</text>
+                    <text x="181" y="168" fill="hsl(230,15%,6%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Apr</text>
+                    <text x="216" y="168" fill="hsl(230,15%,6%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Mag</text>
+                    <text x="251" y="168" fill="hsl(230,15%,6%)" fontSize="9" fontWeight="600" fontFamily="sans-serif" textAnchor="middle" opacity="0.5">Giu</text>
                   </svg>
                 </div>
                 <h3 className="font-sans font-semibold text-lg mb-2">La previsione, mese per mese</h3>
@@ -246,7 +246,7 @@ export default function Landing() {
       <section className="relative bg-foreground overflow-hidden rounded-t-[2rem] -mt-8 z-[4]">
         <div className="relative z-10 px-6 md:px-12 lg:px-20 py-20 md:py-28">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="font-sans text-3xl md:text-5xl font-bold tracking-tight mb-5 text-background text-balance">
+            <h2 className="font-display text-3xl md:text-5xl font-bold tracking-tight mb-5 text-background text-balance">
               Il vostro lavoro merita più di un foglio di calcolo.
             </h2>
             <p className="text-background/60 text-lg mb-10 max-w-xl mx-auto text-balance">
@@ -266,8 +266,8 @@ export default function Landing() {
       <footer className="bg-foreground border-t border-background/10 px-6 md:px-12 lg:px-20 py-10">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-start justify-between gap-8">
           <div className="flex items-center gap-1.5">
-            <DMark className="h-6 w-6 text-background" />
-            <span className="font-bold text-sm tracking-tight text-background">{PRODOTTO.nome}</span>
+            <DMark />
+            <span className="font-display font-bold text-sm tracking-tight text-background">{PRODOTTO.nome}</span>
           </div>
           <div className="flex gap-8 text-sm text-background/50">
             <Link to="/auth" className="hover:text-background transition-colors">Entra</Link>

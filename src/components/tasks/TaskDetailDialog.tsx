@@ -25,7 +25,7 @@ interface TaskDetailDialogProps {
 
 const priorityColors: Record<string, string> = {
   high: "bg-destructive/10 text-destructive border-destructive/20",
-  medium: "bg-orange-500/10 text-orange-600 border-orange-500/20",
+  medium: "bg-orange-500/10 text-orange-800 dark:text-orange-300 border-orange-500/20",
   low: "bg-muted text-muted-foreground border-border",
 };
 

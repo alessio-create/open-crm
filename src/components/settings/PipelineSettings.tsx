@@ -147,7 +147,7 @@ export function PipelineSettings() {
               onDragEnter={() => handleDragEnter(index)}
               onDragEnd={handleDragEnd}
               onDragOver={(e) => e.preventDefault()}
-              className="flex items-center gap-3 rounded-lg border p-3 bg-background cursor-grab active:cursor-grabbing"
+              className="flex items-center gap-3 rounded-lg border p-3 bg-card cursor-grab active:cursor-grabbing"
             >
               <GripVertical className="h-4 w-4 text-muted-foreground shrink-0" />
               <div className="h-4 w-4 rounded-full shrink-0" style={{ backgroundColor: stage.color }} />

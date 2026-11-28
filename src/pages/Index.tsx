@@ -88,10 +88,10 @@ export default function Index() {
   ];
 
   const statCards = [
-    { label: "Trattative totali", value: String(stats?.totalDeals || 0), icon: Target, color: "hsl(210, 70%, 55%)" },
-    { label: "Valore in pipeline", value: formatCurrency(stats?.totalValue || 0), icon: Euro, color: "hsl(170, 50%, 45%)" },
-    { label: "Tasso di successo", value: `${stats?.winRate || 0}%`, icon: TrendingUp, color: "hsl(262, 60%, 55%)" },
-    { label: "Durata media", value: stats?.avgCycle ? `${stats.avgCycle} giorni` : "—", icon: Clock, color: "hsl(14, 98%, 60%)" },
+    { label: "Trattative totali", value: String(stats?.totalDeals || 0), icon: Target, color: "hsl(var(--stage-prospect))" },
+    { label: "Valore in pipeline", value: formatCurrency(stats?.totalValue || 0), icon: Euro, color: "hsl(var(--stage-won))" },
+    { label: "Tasso di successo", value: `${stats?.winRate || 0}%`, icon: TrendingUp, color: "hsl(var(--stage-qualified))" },
+    { label: "Durata media", value: stats?.avgCycle ? `${stats.avgCycle} giorni` : "—", icon: Clock, color: "hsl(var(--stage-proposal))" },
   ];
 
   return (
@@ -146,7 +146,7 @@ export default function Index() {
             </CardHeader>
             <CardContent>
               {isLoading ? <Skeleton className="h-7 w-20" /> : (
-                <div className="text-xl font-semibold">{stat.value}</div>
+                <div className="font-mono text-xl font-medium">{stat.value}</div>
               )}
             </CardContent>
           </Card>

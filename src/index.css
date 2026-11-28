@@ -1,50 +1,47 @@
-/* Qui c'era un @import di Outfit da Google Fonts, messo DOPO le direttive
-   Tailwind: in CSS l'@import deve precedere qualunque altra regola, quindi
-   veniva ignorato e il server di sviluppo usciva con errore. Era anche
-   inutile: index.html carica già Outfit, con il preconnect, cioè prima e
-   meglio di un import annidato in un foglio di stile. */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* Cream & Ink — lo stile condiviso con agent-sprint-board. I caratteri
+   (Inter, Space Grotesk, JetBrains Mono) li carica index.html. */
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 170 15% 12%;
+    --background: 43 46% 94%;
+    --foreground: 230 15% 6%;
 
     --card: 0 0% 100%;
-    --card-foreground: 170 15% 12%;
+    --card-foreground: 230 15% 6%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 170 15% 12%;
+    --popover-foreground: 230 15% 6%;
 
-    --primary: 14 98% 60%;
+    --primary: 215 86% 43%;
     --primary-foreground: 0 0% 100%;
 
+    --secondary: 42 38% 89%;
+    --secondary-foreground: 230 15% 6%;
 
-    --secondary: 170 22% 95%;
-    --secondary-foreground: 170 15% 12%;
+    --muted: 42 38% 89%;
+    --muted-foreground: 44 9% 38%;
 
-    --muted: 170 20% 95%;
-    --muted-foreground: 170 12% 46%;
+    --accent: 42 38% 89%;
+    --accent-foreground: 230 15% 6%;
 
-    --accent: 170 22% 95%;
-    --accent-foreground: 170 15% 12%;
-
-    --destructive: 0 72% 51%;
+    /* 45% e non 51%: il rosso fa da testo sopra il suo stesso fondo tenue
+       (le urgenze "Alta"), e lì serve almeno 4,5:1. */
+    --destructive: 0 72% 45%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 170 10% 89%;
-    --input: 170 10% 89%;
-    --ring: 14 98% 60%;
+    --border: 43 26% 81%;
+    --input: 43 26% 81%;
+    --ring: 215 86% 43%;
 
     --radius: 0.625rem;
 
-    /* I colori delle superfici della vetrina */
-    --surface-mint: 170 25% 94%;
-    --surface-mint-strong: 170 32% 82%;
-    --teal-data: 170 50% 45%;
-    --teal-dark: 170 15% 15%;
+    /* Le superfici della vetrina e della pagina di accesso */
+    --surface: 42 38% 89%;
+    --surface-strong: 43 26% 81%;
+    --ink: 230 15% 6%;
 
     /* I colori degli stadi della pipeline */
     --stage-prospect: 210 70% 55%;
@@ -54,39 +51,39 @@
     --stage-won: 170 50% 45%;
     --stage-lost: 0 65% 50%;
 
-    /* Barra laterale — superficie menta con testo scuro */
-    --sidebar-background: 170 25% 94%;
-    --sidebar-foreground: 170 15% 12%;
-    --sidebar-primary: 14 98% 60%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 170 20% 88%;
-    --sidebar-accent-foreground: 170 15% 12%;
-    --sidebar-border: 170 15% 88%;
-    --sidebar-ring: 14 98% 60%;
+    /* Barra laterale — inchiostro con testo crema. La voce attiva è crema
+       piena (--sidebar-primary) con testo inchiostro. */
+    --sidebar-background: 230 15% 6%;
+    --sidebar-foreground: 44 14% 68%;
+    --sidebar-primary: 43 46% 94%;
+    --sidebar-primary-foreground: 230 15% 6%;
+    --sidebar-accent: 230 12% 14%;
+    --sidebar-accent-foreground: 43 46% 94%;
+    --sidebar-border: 230 12% 14%;
+    --sidebar-ring: 215 88% 62%;
   }
 
   .dark {
-    --background: 170 12% 7%;
-    --foreground: 170 10% 93%;
+    --background: 230 15% 6%;
+    --foreground: 43 46% 94%;
 
-    --card: 170 10% 11%;
-    --card-foreground: 170 10% 93%;
+    --card: 228 14% 10%;
+    --card-foreground: 43 46% 94%;
 
-    --popover: 170 10% 11%;
-    --popover-foreground: 170 10% 93%;
+    --popover: 228 14% 10%;
+    --popover-foreground: 43 46% 94%;
 
-    --primary: 14 98% 65%;
-    --primary-foreground: 0 0% 100%;
+    --primary: 215 88% 62%;
+    --primary-foreground: 230 15% 6%;
 
+    --secondary: 228 12% 15%;
+    --secondary-foreground: 43 46% 94%;
 
-    --secondary: 170 8% 16%;
-    --secondary-foreground: 170 10% 93%;
+    --muted: 228 12% 15%;
+    --muted-foreground: 42 10% 62%;
 
-    --muted: 170 8% 16%;
-    --muted-foreground: 170 6% 50%;
-
-    --accent: 170 8% 16%;
-    --accent-foreground: 170 10% 93%;
+    --accent: 228 12% 15%;
+    --accent-foreground: 43 46% 94%;
 
     /* Il rosso scuro di prima (0 62% 30%) era pensato come sfondo, ma qui
        --destructive è quasi sempre TESTO: l'urgenza "Alta" delle cose da
@@ -98,49 +95,47 @@
     --destructive: 0 91% 71%;
     --destructive-foreground: 0 0% 10%;
 
-    --border: 170 8% 18%;
-    --input: 170 8% 18%;
-    --ring: 14 98% 65%;
+    --border: 228 12% 18%;
+    --input: 228 12% 18%;
+    --ring: 215 88% 62%;
 
-    --surface-mint: 170 10% 14%;
-    --surface-mint-strong: 170 12% 20%;
-    --teal-data: 170 50% 50%;
-    --teal-dark: 170 15% 80%;
+    --surface: 228 14% 10%;
+    --surface-strong: 228 12% 18%;
+    --ink: 230 15% 6%;
 
-    --sidebar-background: 170 10% 11%;
-    --sidebar-foreground: 170 8% 82%;
-    --sidebar-primary: 14 98% 65%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 170 10% 16%;
-    --sidebar-accent-foreground: 170 8% 82%;
-    --sidebar-border: 170 8% 16%;
-    --sidebar-ring: 14 98% 65%;
+    --sidebar-background: 230 15% 6%;
+    --sidebar-foreground: 44 14% 68%;
+    --sidebar-primary: 43 46% 94%;
+    --sidebar-primary-foreground: 230 15% 6%;
+    --sidebar-accent: 228 12% 15%;
+    --sidebar-accent-foreground: 43 46% 94%;
+    --sidebar-border: 228 12% 18%;
+    --sidebar-ring: 215 88% 62%;
   }
 }
 
 /* La vetrina resta chiara anche quando il prodotto è in tema scuro */
 .force-light {
-  --background: 150 20% 95%;
-  --foreground: 180 10% 10%;
+  --background: 43 46% 94%;
+  --foreground: 230 15% 6%;
   --card: 0 0% 100%;
-  --card-foreground: 180 10% 10%;
+  --card-foreground: 230 15% 6%;
   --popover: 0 0% 100%;
-  --popover-foreground: 180 10% 10%;
-  --primary: 14 98% 60%;
+  --popover-foreground: 230 15% 6%;
+  --primary: 215 86% 43%;
   --primary-foreground: 0 0% 100%;
-  --secondary: 170 14% 90%;
-  --secondary-foreground: 170 15% 12%;
-  --muted: 170 12% 90%;
-  --muted-foreground: 170 8% 46%;
-  --accent: 170 14% 90%;
-  --accent-foreground: 170 15% 12%;
-  --border: 170 10% 86%;
-  --input: 170 10% 86%;
-  --ring: 14 98% 60%;
-  --surface-mint: 170 25% 94%;
-  --surface-mint-strong: 170 32% 82%;
-  --teal-data: 170 50% 45%;
-  --teal-dark: 170 15% 15%;
+  --secondary: 42 38% 89%;
+  --secondary-foreground: 230 15% 6%;
+  --muted: 42 38% 89%;
+  --muted-foreground: 44 9% 38%;
+  --accent: 42 38% 89%;
+  --accent-foreground: 230 15% 6%;
+  --border: 43 26% 81%;
+  --input: 43 26% 81%;
+  --ring: 215 86% 43%;
+  --surface: 42 38% 89%;
+  --surface-strong: 43 26% 81%;
+  --ink: 230 15% 6%;
 }
 
 @layer base {
@@ -149,14 +144,12 @@
   }
 
   body {
-    @apply bg-background text-foreground;
-    font-family: 'Outfit', sans-serif;
+    @apply bg-background font-sans text-foreground;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Outfit', sans-serif;
     letter-spacing: -0.02em;
   }
 }

@@ -46,10 +46,9 @@ const NotFound = () => {
         </div>
 
         <div className="space-y-2">
-          {/* Niente font scritto a mano: qui c'era "Space Grotesk", che il
-              prodotto non carica da nessuna parte, quindi il 404 cadeva sul
-              sans-serif di sistema. Senza l'override eredita Outfit dal body. */}
-          <h1 className="text-7xl font-bold text-primary">404</h1>
+          {/* Il carattere dei titoli è font-display (Space Grotesk), caricato
+              da index.html: niente font scritto a mano nello stile inline. */}
+          <h1 className="font-display text-7xl font-bold text-primary">404</h1>
           <p className="text-xl font-medium text-foreground">Pagina non trovata</p>
         </div>
 

@@ -78,7 +78,7 @@ export default function Reports() {
               <CardTitle className="text-sm font-medium text-muted-foreground">{s.label}</CardTitle>
             </CardHeader>
             <CardContent>
-              {statsLoading ? <Skeleton className="h-8 w-20" /> : <div className="text-2xl font-bold">{s.value}</div>}
+              {statsLoading ? <Skeleton className="h-8 w-20" /> : <div className="font-mono text-2xl font-medium">{s.value}</div>}
             </CardContent>
           </Card>
         ))}

@@ -25,16 +25,19 @@ non era vera.
 
 ## Il carattere non si sceglie qui
 
-Il carattere del prodotto è Outfit e lo dichiara `index.css`. Non aggiungere
-`@import` di font né regole sul `body` nel file del marchio: questo file si
-carica fuori dai layer e scavalcherebbe Outfit, lasciando i titoli con un
-carattere e il testo sotto con un altro. È il difetto che ha fatto girare il
-prodotto su Inter e Outfit insieme per tutte le schermate.
+I caratteri del prodotto sono quelli di Cream & Ink: Inter per il testo,
+Space Grotesk per titoli e nome (`font-display`), JetBrains Mono per importi e
+codici (`font-mono`). Li carica `index.html` e li nomina `tailwind.config.ts`.
+Non aggiungere `@import` di font né regole sul `body` nel file del marchio:
+questo file si carica fuori dai layer e scavalcherebbe quelli di serie,
+lasciando i titoli con un carattere e il testo sotto con un altro. È il
+difetto che ha fatto girare il prodotto su due caratteri insieme per tutte le
+schermate.
 
 ## I colori si scrivono in HSL, senza `hsl()`
 
-Tailwind li avvolge da solo. `--primary: 250 84% 54%` è corretto;
-`--primary: #4f2fe0` **non** funziona.
+Tailwind li avvolge da solo. `--primary: 215 86% 43%` è corretto;
+`--primary: #0f5fcc` **non** funziona.
 
 ## Quali variabili contano davvero
 

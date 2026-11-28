@@ -78,7 +78,7 @@ export function ClosingSoon({ since }: { since?: string | null }) {
                       <p className="text-sm font-medium">{d.title}</p>
                       <p className="text-xs text-muted-foreground">{d.companies?.name} · {formatDate(d.close_date)}</p>
                     </div>
-                    <span className="text-sm font-semibold">{formatCurrency(Number(d.value))}</span>
+                    <span className="font-mono text-sm font-medium">{formatCurrency(Number(d.value))}</span>
                   </div>
                 ))}
               </div>

@@ -60,8 +60,8 @@ export function AppSidebar() {
     <Sidebar>
       <SidebarHeader className="p-4">
         <NavLink to="/" className="flex items-center gap-2">
-          <DMark className="h-7 w-7 text-sidebar-foreground" />
-          <span className="text-lg font-bold tracking-tight text-sidebar-foreground">
+          <DMark />
+          <span className="font-display text-lg font-bold tracking-tight text-sidebar-primary">
             {PRODOTTO.nome}
           </span>
         </NavLink>
@@ -73,13 +73,15 @@ export function AppSidebar() {
             <SidebarMenu>
               {mainNav.map((item) => (
                 <SidebarMenuItem key={item.title}>
-                  <SidebarMenuButton asChild>
-                    <NavLink
-                      to={item.to}
-                      className={({ isActive }) =>
-                        isActive ? "bg-sidebar-accent text-sidebar-accent-foreground font-medium" : ""
-                      }
-                    >
+                  {/* La voce attiva si riconosce dalla classe «active» che NavLink
+                      mette da sola. Prima c'era una funzione in className: dentro
+                      asChild lo Slot di Radix la convertiva in testo, quindi lo
+                      stato attivo non si vedeva mai. */}
+                  <SidebarMenuButton
+                    asChild
+                    className="[&.active]:bg-sidebar-primary [&.active]:font-semibold [&.active]:text-sidebar-primary-foreground [&.active]:hover:bg-sidebar-primary [&.active]:hover:text-sidebar-primary-foreground"
+                  >
+                    <NavLink to={item.to}>
                       <item.icon className="h-4 w-4" />
                       <span>{item.title}</span>
                     </NavLink>
@@ -114,7 +116,7 @@ export function AppSidebar() {
               <AvatarImage src={profile?.avatar_url || ""} className="object-cover" />
               <AvatarFallback className="text-[10px]">{(profile?.full_name || user.email || "U").slice(0, 2).toUpperCase()}</AvatarFallback>
             </Avatar>
-            <p className="truncate text-xs text-sidebar-foreground/60">
+            <p className="truncate text-xs text-sidebar-foreground">
               {profile?.full_name || user.email}
             </p>
           </div>

@@ -94,7 +94,7 @@ export function ContactDetailSheet({ contact, open, onOpenChange }: ContactDetai
   return (
     <Sheet open={open} onOpenChange={(o) => { if (!o) setEditing(false); onOpenChange(o); }}>
       <SheetContent className="w-full sm:max-w-lg overflow-y-auto p-0">
-        <div className="sticky top-0 z-10 border-b bg-background">
+        <div className="sticky top-0 z-10 border-b bg-card">
           <div className="flex items-center justify-end gap-1 px-4 py-2 border-b border-border/50">
             <Button variant="ghost" size="icon" className="h-8 w-8" onClick={() => setEditing(!editing)} title={editing ? "Annulla la modifica" : "Modifica"}>
               {editing ? <X className="h-4 w-4" /> : <Pencil className="h-4 w-4" />}

@@ -28,10 +28,10 @@ export function KanbanColumn({ stage, deals, onDrop, onDealClick, onAddDeal }: K
         </span>
       </div>
       {totalValue > 0 && (
-        <p className="mb-2 text-xs font-medium text-muted-foreground">{formatCurrency(totalValue)}</p>
+        <p className="mb-2 font-mono text-xs font-medium text-muted-foreground">{formatCurrency(totalValue)}</p>
       )}
       <div
-        className={`space-y-2 rounded-xl p-3 min-h-[400px] transition-colors ${isDragOver ? "bg-primary/10 ring-2 ring-primary/30" : "bg-muted/50"}`}
+        className={`space-y-2 rounded-xl p-3 min-h-[400px] transition-colors ${isDragOver ? "bg-primary/10 ring-2 ring-primary/30" : "bg-muted"}`}
         onDragOver={(e) => { e.preventDefault(); setIsDragOver(true); }}
         onDragLeave={() => setIsDragOver(false)}
         onDrop={(e) => {

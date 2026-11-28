@@ -114,14 +114,14 @@ export default function Auth() {
   const isMint = authStyle === "mint";
 
   const leftPanelClasses = isMint
-    ? "bg-surface-mint"
+    ? "bg-surface"
     : isDark
-    ? "bg-teal-dark"
+    ? "bg-ink"
     : "relative";
 
   const textColor = isMint ? "text-foreground" : "text-white";
   const subtextColor = isMint ? "text-muted-foreground" : "text-white/60";
-  const footerColor = isMint ? "text-muted-foreground/60" : "text-white/30";
+  const footerColor = isMint ? "text-muted-foreground" : "text-white/30";
 
   return (
     <div className="flex min-h-screen">
@@ -134,7 +134,7 @@ export default function Auth() {
           <div
             className="absolute inset-0 opacity-30"
             style={{
-              background: "radial-gradient(ellipse at 30% 80%, hsl(var(--teal-data) / 0.4), transparent 60%)",
+              background: "radial-gradient(ellipse at 30% 80%, hsl(var(--primary) / 0.4), transparent 60%)",
             }}
           />
         )}
@@ -142,12 +142,12 @@ export default function Auth() {
         {/* Content */}
         <div className="relative z-10 flex flex-col justify-between p-12 w-full">
           <div className="flex items-center gap-2">
-            <DMark className="h-9 w-9" />
-            <span className="font-bold text-xl tracking-tight">{PRODOTTO.nome}</span>
+            <DMark />
+            <span className="font-display font-bold text-xl tracking-tight">{PRODOTTO.nome}</span>
           </div>
 
           <div className="space-y-6">
-            <h1 className={`text-5xl lg:text-6xl font-bold leading-[1.08] ${textColor}`}>
+            <h1 className={`font-display text-5xl lg:text-6xl font-bold leading-[1.08] ${textColor}`}>
               Più trattative chiuse,<br />
               meno confusione.
             </h1>
@@ -166,7 +166,7 @@ export default function Auth() {
       {/* Right panel — pure white, no card */}
       <div className="flex flex-1 flex-col items-center justify-center p-6 sm:p-12 bg-white dark:bg-card">
         <div className="w-full max-w-sm">
-          <h2 className="text-2xl font-semibold mb-1">
+          <h2 className="font-display text-2xl font-bold mb-1">
             {isLogin ? "Bentornati" : "Create il vostro account"}
           </h2>
           <p className="text-sm text-muted-foreground mb-8">
