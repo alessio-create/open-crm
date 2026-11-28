@@ -1,21 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Open CRM: The open-source CRM your AI agents can work in." font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
 <style>@keyframes hop{0%,22%{transform:none}30%,52%{transform:translateX(176px)}60%,92%{transform:translateX(352px)}100%{transform:none}}.card{animation:hop 9s cubic-bezier(.6,0,.3,1) infinite}.dot{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){.card,.dot{animation:none}}</style>
-<rect width="1280" height="360" rx="18" fill="#101413"/>
-<rect x="56" y="62" width="56" height="56" rx="14" fill="#FC6A33"/>
-<text x="84" y="101" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">O</text>
-<text x="56" y="182" font-size="54" font-weight="700" fill="#F3F5F4">Open CRM</text>
-<text x="56" y="226" font-size="22" fill="#93A09B">The open-source CRM your AI agents can work in.</text>
-<rect x="56" y="262" width="178" height="36" rx="18" fill="#171D1B" stroke="#2A3330"/><text x="145" y="286" text-anchor="middle" font-size="15" fill="#F3F5F4">MCP server · 9 tools</text>
-<rect x="246.0" y="262" width="148" height="36" rx="18" fill="#171D1B" stroke="#2A3330"/><text x="320" y="286" text-anchor="middle" font-size="15" fill="#F3F5F4">React + Supabase</text>
-<rect x="406.4" y="262" width="126" height="36" rx="18" fill="#171D1B" stroke="#2A3330"/><text x="470" y="286" text-anchor="middle" font-size="15" fill="#F3F5F4">MIT · fork it</text>
-<rect x="700" y="56" width="164" height="248" rx="12" fill="#171D1B" stroke="#2A3330"/><text x="716" y="86" font-size="14" font-weight="600" fill="#93A09B">Lead</text>
-<rect x="712" y="196" width="140" height="40" rx="8" fill="#101413" stroke="#2A3330"/><rect x="724" y="210" width="60" height="8" rx="4" fill="#2A3330"/>
-<rect x="712" y="246" width="140" height="40" rx="8" fill="#101413" stroke="#2A3330"/><rect x="724" y="260" width="80" height="8" rx="4" fill="#2A3330"/>
-<rect x="876" y="56" width="164" height="248" rx="12" fill="#171D1B" stroke="#2A3330"/><text x="892" y="86" font-size="14" font-weight="600" fill="#93A09B">Proposal</text>
-<rect x="888" y="196" width="140" height="40" rx="8" fill="#101413" stroke="#2A3330"/><rect x="900" y="210" width="80" height="8" rx="4" fill="#2A3330"/>
-<rect x="888" y="246" width="140" height="40" rx="8" fill="#101413" stroke="#2A3330"/><rect x="900" y="260" width="100" height="8" rx="4" fill="#2A3330"/>
-<rect x="1052" y="56" width="164" height="248" rx="12" fill="#171D1B" stroke="#2A3330"/><text x="1068" y="86" font-size="14" font-weight="600" fill="#93A09B">Won</text>
-<rect x="1064" y="196" width="140" height="40" rx="8" fill="#101413" stroke="#2A3330"/><rect x="1076" y="210" width="100" height="8" rx="4" fill="#2A3330"/>
-<rect x="1064" y="246" width="140" height="40" rx="8" fill="#101413" stroke="#2A3330"/><rect x="1076" y="260" width="60" height="8" rx="4" fill="#2A3330"/>
-<g class="card"><rect x="712" y="102" width="140" height="80" rx="10" fill="#101413" stroke="#FC6A33" stroke-width="2"/><text x="726" y="132" font-size="15" font-weight="600" fill="#F3F5F4">Nova Srl</text><text x="726" y="156" font-size="13" fill="#93A09B">€ 12.400 · new deal</text>
+<rect x="0.5" y="0.5" width="1279" height="359" rx="18" fill="#F6F2E7" stroke="#DDD5C2"/>
+<rect x="56" y="62" width="56" height="56" rx="14" fill="#0F5FCC"/>
+<text x="84" y="101" text-anchor="middle" font-size="30" font-weight="700" font-family="'Space Grotesk', Inter, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#fff">O</text>
+<text x="56" y="182" font-size="54" font-weight="700" font-family="'Space Grotesk', Inter, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#0E0F13">Open CRM</text>
+<text x="56" y="226" font-size="22" fill="#6B6658">The open-source CRM your AI agents can work in.</text>
+<rect x="56" y="262" width="178" height="36" rx="18" fill="#EFE9DA" stroke="#DDD5C2"/><text x="145" y="286" text-anchor="middle" font-size="15" fill="#0E0F13">MCP server · 9 tools</text>
+<rect x="246.0" y="262" width="148" height="36" rx="18" fill="#EFE9DA" stroke="#DDD5C2"/><text x="320" y="286" text-anchor="middle" font-size="15" fill="#0E0F13">React + Supabase</text>
+<rect x="406.4" y="262" width="126" height="36" rx="18" fill="#EFE9DA" stroke="#DDD5C2"/><text x="470" y="286" text-anchor="middle" font-size="15" fill="#0E0F13">MIT · fork it</text>
+<rect x="700" y="56" width="164" height="248" rx="12" fill="#EFE9DA" stroke="#DDD5C2"/><text x="716" y="86" font-size="14" font-weight="600" fill="#6B6658">Primo contatto</text>
+<rect x="712" y="206" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="724" y="221" width="60" height="8" rx="4" fill="#DDD5C2"/>
+<rect x="712" y="252" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="724" y="267" width="80" height="8" rx="4" fill="#DDD5C2"/>
+<rect x="876" y="56" width="164" height="248" rx="12" fill="#EFE9DA" stroke="#DDD5C2"/><text x="892" y="86" font-size="14" font-weight="600" fill="#6B6658">Proposta</text>
+<rect x="888" y="206" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="900" y="221" width="80" height="8" rx="4" fill="#DDD5C2"/>
+<rect x="888" y="252" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="900" y="267" width="100" height="8" rx="4" fill="#DDD5C2"/>
+<rect x="1052" y="56" width="164" height="248" rx="12" fill="#EFE9DA" stroke="#DDD5C2"/><text x="1068" y="86" font-size="14" font-weight="600" fill="#6B6658">Negoziazione</text>
+<rect x="1064" y="206" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="1076" y="221" width="100" height="8" rx="4" fill="#DDD5C2"/>
+<rect x="1064" y="252" width="140" height="38" rx="8" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="1076" y="267" width="60" height="8" rx="4" fill="#DDD5C2"/>
+<g class="card"><rect x="712" y="102" width="140" height="96" rx="10" fill="#FFFFFF" stroke="#0F5FCC" stroke-width="2"/><text x="726" y="132" font-family="'JetBrains Mono', Consolas, Menlo, monospace" font-size="12" fill="#0F5FCC">BALESTRI</text><text x="726" y="152" font-size="15" font-weight="600" fill="#0E0F13">App magazzino</text><text x="726" y="172" font-size="13" fill="#6B6658">€ 27.800 · Giorgio T.</text>
+<rect x="756" y="186" width="104" height="24" rx="12" fill="#0E0F13"/><circle class="dot" cx="772" cy="198" r="4" fill="#E8F04B"/><text x="782" y="203" font-size="12" font-weight="600" fill="#F6F2E7">Claude · MCP</text>
 </g></svg>
