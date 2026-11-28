@@ -1,6 +1,6 @@
 import { Deal } from "@/hooks/useDeals";
 import { formatCurrency, formatDate } from "@/lib/formatters";
-import { Calendar, Euro, GripVertical } from "lucide-react";
+import { Calendar, GripVertical } from "lucide-react";
 
 interface DealCardProps {
   deal: Deal;
@@ -30,8 +30,7 @@ export function DealCard({ deal, stageColor, onClick }: DealCardProps) {
         )}
         <div className="flex items-center gap-3 text-xs text-muted-foreground">
           {deal.value > 0 && (
-            <span className="flex items-center gap-1 font-mono font-medium text-foreground">
-              <Euro className="h-3 w-3" />
+            <span className="font-mono font-medium text-foreground">
               {formatCurrency(deal.value)}
             </span>
           )}
