@@ -1,3 +1,5 @@
+<img src="docs/media/banner.svg" width="100%" alt="Open CRM: the open-source CRM your AI agents can work in. MCP server with 9 tools, React + Supabase, MIT.">
+
 # Open CRM
 
 An open-source sales CRM you can fork and run on your own Supabase project, with a
