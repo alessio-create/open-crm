@@ -156,9 +156,7 @@ verify the token or webhook secret themselves.
    variables. Add a rewrite of all routes to `/index.html` if your host does not
    do it for you.
 
-The project was born on [Lovable](https://lovable.dev), so you can also import
-your fork there and keep editing it with Lovable, connected to your own Supabase
-project.
+The project was born on [Lovable](https://lovable.dev) and uses its usual stack.
 
 ### Check your setup
 
