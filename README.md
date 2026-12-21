@@ -1,6 +1,6 @@
-<img src="docs/media/banner.svg" width="100%" alt="Open CRM: the open-source CRM your AI agents can work in. MCP server with 9 tools, React + Supabase, MIT.">
-
 # Open CRM
+
+![A pass through every section of the app](docs/media/00-overview.gif)
 
 An open-source sales CRM you can fork and run on your own Supabase project, with a
 built-in MCP server so an AI agent (Claude or any MCP client) can read and update
@@ -21,10 +21,6 @@ Everything below is recorded from the app running locally, filled with made-up d
 to open a full-size screenshot.
 
 ### A quick look around
-
-A pass through every section, in the order of the sidebar.
-
-![A pass through every section of the app](docs/media/00-overview.gif)
 
 ### Dashboard
 
